@@ -1,0 +1,7 @@
+{
+  "name": "crm-ui-tests",
+  "private": true,
+  "dependencies": {
+    "taiko": "1.4.3"
+  }
+}

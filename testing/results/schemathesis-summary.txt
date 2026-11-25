@@ -1,0 +1,19 @@
+Schemathesis 4.34.2
+Spec: http://127.0.0.1:8001/openapi.json
+Phase: coverage
+Operations: 14 selected, 14 tested
+Result: 4 passed, 10 failed
+Generated cases: 150
+Unique failures: 17
+Duration: 6.80s
+Seed: 36531860431890885486907140896758894823
+
+Failures:
+- ST101 server error: 7
+- ST103 undocumented status code: 10
+
+The 500 responses in this run were sqlite3.ProgrammingError: a connection created on one thread was used on another. Schemathesis was running at the same time as a Vegeta attack. A later request to the same URLs, with no second client, returned the handler status (200 or 404 or 422), not 500.
+
+Undocumented codes that the handlers do return:
+- 404 Customer not found, Deal not found, Activity not found
+- 400 on GET /api/deals?stage= when the stage name is not one of the five stages

@@ -1,0 +1,9 @@
+backend/.venv/
+backend/data/
+frontend/node_modules/
+testing/ui/node_modules/
+frontend/.next/
+frontend/.env.local
+__pycache__/
+*.pyc
+.schemathesis/

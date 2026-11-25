@@ -1,0 +1,15 @@
+﻿D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:29: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:34: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:39: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:44: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:49: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:54: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:59: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:64: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:69: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:75: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:81: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:86: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:91: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:96: info: Confirmed over all paths.
+D:\New Folder\unique-projects\react project\crm-system\testing\whitebox\contracts.py:101: info: Confirmed over all paths.
